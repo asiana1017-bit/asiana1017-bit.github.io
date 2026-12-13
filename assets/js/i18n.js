@@ -164,6 +164,119 @@ window.I18N = {
       "This estimator needs JavaScript. Turn it on, or read the short version: a comfortable day in Seoul runs about ₩150,000–250,000 per person (US$115–190 / NT$3,700–6,200), including a hotel room shared by two, three meals, subway fares and a little shopping.",
     "noscript.goods":
       "Our digital goods are on Gumroad: wallpapers, planners and guides.",
+
+    "nav.kbeauty": "K-beauty",
+
+    "kb.eyebrow": "K-beauty, in order",
+    "kb.title": "The 5-step Korean skincare routine.",
+    "kb.lede":
+      "Five products, in the order Koreans actually use them — cleanser, toner, serum, cream, sunscreen. What each step is for, how much goes on your face, and what not to mix. Written for skin that is dry or easily annoyed.",
+    "kb.ctaSteps": "Jump to the five steps",
+    "kb.ctaTool": "Korea trip budget tool",
+    "kb.stepsEyebrow": "The five steps",
+    "kb.stepsTitle": "One product per step, nothing extra",
+    "kb.stepsSub":
+      "These are the bottles Korean drugstores and Olive Young keep selling out of — not the most expensive, the ones people buy again. Each card says what it does and exactly how much goes on your face.",
+
+    "kb.p1role": "Step 1 · Cleanser",
+    "kb.p1name": "Round Lab 1025 Dokdo Cleanser · 200 ml",
+    "kb.p1what":
+      "A low-pH gel cleanser made with deep-sea water from Ulleungdo. It lifts sunscreen and sebum without the tight, squeaky finish that makes people over-moisturise.",
+    "kb.p1how":
+      "A bean-sized amount, lathered in your hands, 30 seconds on damp skin, rinsed with lukewarm water. Evening only, unless your skin turns oily by midday.",
+    "kb.p1note": "If your face feels tight afterwards, skip the double cleanse — one round is enough.",
+
+    "kb.p2role": "Step 2 · Toner",
+    "kb.p2name": "Anua Heartleaf 77 Hyaluron Soothing Toner · 150 ml",
+    "kb.p2what":
+      "77% heartleaf extract, the leaf Korean pharmacists reach for when skin is red and hot. Watery rather than sticky, so it layers under anything.",
+    "kb.p2how":
+      "A 500-won coin-sized puddle, about 3–4 ml, pressed in with your palms within three minutes of washing.",
+    "kb.p2note": "Use your hands. A cotton pad drags on skin that is already sensitised.",
+
+    "kb.p3role": "Step 3 · Serum",
+    "kb.p3name": "Torriden Dive-In Low Molecular Hyaluronic Acid Serum · 50 ml",
+    "kb.p3what":
+      "Five sizes of hyaluronic acid, including low-molecular ones that sit deeper in the skin. This is the bottle Koreans buy when their face feels thirsty rather than irritated.",
+    "kb.p3how":
+      "3–4 drops, morning and evening, spread from the centre of the face outwards and down the neck.",
+    "kb.p3note":
+      "Always finish with cream. Hyaluronic acid pulls water towards it — without a seal on top it can leave skin feeling tighter.",
+
+    "kb.p4role": "Step 4 · Cream",
+    "kb.p4name": "AESTURA Atobarrier365 Cream Plus · 90 ml",
+    "kb.p4what":
+      "A ceramide barrier cream from the pharmacy-side line dermatologists hand out after laser work. Rich, but it sinks in instead of sitting on top.",
+    "kb.p4how":
+      "Two pea-sized amounts warmed between your palms and pressed on. A thin layer in the morning, a generous one at night.",
+    "kb.p4note": "A thick morning layer makes sunscreen and makeup pill — save the heavy layer for bedtime.",
+
+    "kb.p5role": "Step 5 · Sunscreen",
+    "kb.p5name": "Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+ PA++++ · 50 ml + 10 ml set",
+    "kb.p5what":
+      "The rice-extract sunscreen that made K-beauty sunscreen famous abroad: no white cast, no sting, and it sits happily under makeup.",
+    "kb.p5how":
+      "Two finger-lengths, about 1.2 ml, for face and neck — 15 minutes before you go out, and again every 2–3 hours outdoors.",
+    "kb.p5note": "Sitting by a window counts as sun. Cleanse it off at night.",
+
+    "kb.chipIH": "iHerb link coming soon",
+    "kb.chipOY": "Olive Young link coming soon",
+    "kb.shopNote":
+      "Where to buy: all five brands ship internationally through Olive Young Global and iHerb. We are setting those links up and they will appear here once approved — this page never sends you to a Korean-only store with a won price.",
+
+    "kb.amtTitle": "How much to use",
+    "kb.amtSub": "More product is not better product. These amounts are what a dermatologist in Seoul would tell you.",
+    "kb.amt1": "A bean-sized amount, lathered",
+    "kb.amt2": "A 500-won coin-sized puddle, about 3–4 ml",
+    "kb.amt3": "3–4 drops",
+    "kb.amt4": "Two pea-sized amounts",
+    "kb.amt5": "Two finger-lengths, about 1.2 ml",
+
+    "kb.amTitle": "Morning, in order",
+    "kb.pmTitle": "Evening, in order",
+    "kb.am1": "Rinse with lukewarm water (a small amount of cleanser if you are oily)",
+    "kb.am2": "Toner — press in with your palms",
+    "kb.am3": "Serum — 3–4 drops",
+    "kb.am4": "Cream — a thin layer",
+    "kb.am5": "Sunscreen — last, before you leave",
+    "kb.pm1": "Cleanser — 30 seconds, lukewarm water",
+    "kb.pm2": "Toner — while skin is still damp",
+    "kb.pm3": "Serum — 3–4 drops",
+    "kb.pm4": "Cream — a generous layer",
+
+    "kb.mixTitle": "What not to mix",
+    "kb.mixSub": "The five steps above are built to calm and hydrate. These are the combinations that undo it.",
+    "kb.mix1": "Retinol, AHA/BHA or vitamin C on the same night — alternate nights instead of layering them on top of this routine.",
+    "kb.mix2": "Oil cleansing plus foam cleansing every day — one cleanser is enough unless you wear waterproof makeup.",
+    "kb.mix3": "Serum with no cream on top — hyaluronic acid needs something to seal it in.",
+    "kb.mix4": "Cream over sunscreen — in the morning, sunscreen is always the last step.",
+
+    "kb.whoTitle": "Who this routine is for",
+    "kb.whoSub": "Dry, easily annoyed skin — and anyone who wants the order settled before buying more.",
+    "kb.who1": "Skin that feels tight after washing, or flushes easily in winter.",
+    "kb.who2": "Anyone starting from zero who wants the order settled before buying more.",
+    "kb.who3": "People who dislike strong fragrance — all five are mild.",
+    "kb.who4": "Oily skin too: keep steps 1–3 and use the cream only on cheeks and around the eyes.",
+
+    "kb.faqTitle": "Good to know",
+    "kb.f1q": "Do I need all five products?",
+    "kb.f1a":
+      "No. The order matters more than the count: something that cleans, something watery, something that treats, something that seals, and sunscreen in the morning. If you only buy two, buy the cream and the sunscreen.",
+    "kb.f2q": "Where can I buy these outside Korea?",
+    "kb.f2a":
+      "All five brands ship internationally through Olive Young Global and iHerb. The partner links on this page are being set up and will open those stores in a new tab once they are approved; prices and availability differ by country.",
+    "kb.f3q": "Can I use these with retinol or acids?",
+    "kb.f3a":
+      "Yes, on alternate nights. This routine is the calm, hydrating baseline — use the actives only when your skin is not stinging, and keep the cream and sunscreen every day.",
+
+    "kb.disclosure":
+      "Affiliate disclosure: when the partner links above go live, some of them will be affiliate links. If you buy through them we may earn a small commission at no extra cost to you. It never changes what we recommend.",
+    "kb.backTool": "Back to the budget tool",
+    "kb.backStore": "Browse our digital goods",
+
+    "meta.kbeautyTitle": "The 5-Step Korean Skincare Routine — Cleanser, Toner, Serum, Cream, Sunscreen",
+    "meta.kbeautyDesc":
+      "A simple Korean skincare routine in five steps: the products Koreans actually repurchase, how much to use of each, morning and evening order, and what not to mix.",
     "meta.homeTitle": "Korea Travel Budget Estimator — Cozy Minimalist Studio",
     "meta.homeDesc":
       "Free Korea travel budget calculator in USD, TWD and KRW — stays, food, cafés, transit and shopping in one screen. Plus printable planners and Seoul guides.",
@@ -330,6 +443,114 @@ window.I18N = {
     "noscript.calc":
       "此估算器需要 JavaScript。開啟後即可使用；簡單版本：在首爾舒適的一天約每人 ₩150,000–250,000（約 US$115–190 / NT$3,700–6,200），含兩人一房的住宿、三餐、地鐵車資與少量購物。",
     "noscript.goods": "我們的數位商品都在 Gumroad：桌布、手帳與旅遊指南。",
+
+    "nav.kbeauty": "韓妝",
+
+    "kb.eyebrow": "按順序的韓妝",
+    "kb.title": "韓國護膚五步驟。",
+    "kb.lede":
+      "五樣產品，照韓國人實際使用的順序排好——洗面乳、化妝水、精華、乳霜、防曬。每一步為什麼存在、臉上該用多少、哪些不要混著用。寫給乾燥、容易鬧脾氣的肌膚。",
+    "kb.ctaSteps": "直接看五個步驟",
+    "kb.ctaTool": "韓國旅遊預算工具",
+    "kb.stepsEyebrow": "五個步驟",
+    "kb.stepsTitle": "一個步驟一樣，不多加",
+    "kb.stepsSub":
+      "這些是韓國藥妝店和 Olive Young 反覆補貨的瓶子——不是最貴的，是大家會再買一次的。每張卡片寫清楚它做什麼、臉上該用多少。",
+
+    "kb.p1role": "第一步 · 洗面乳",
+    "kb.p1name": "Round Lab 1025 獨島洗面乳 · 200 ml",
+    "kb.p1what":
+      "以鬱陵島深層海水製成的弱酸性凝膠洗面乳。洗掉防曬與皮脂，卻不會留下那種緊繃到想猛擦乳霜的乾澀感。",
+    "kb.p1how":
+      "一顆豆子大小，先在手上起泡，沾濕的臉上停留 30 秒，再用溫水沖淨。只有晚上用，除非你到中午就出油。",
+    "kb.p1note": "洗完如果覺得緊，就不要二次清潔——一次就夠了。",
+
+    "kb.p2role": "第二步 · 化妝水",
+    "kb.p2name": "Anua 魚腥草 77 玻尿酸舒緩化妝水 · 150 ml",
+    "kb.p2what":
+      "含 77% 魚腥草萃取，是韓國藥師在肌膚泛紅發熱時會拿出來的成分。水感不黏，疊在任何東西下面都行。",
+    "kb.p2how": "約 500 韓元硬幣大小的量（3–4 ml），洗完臉三分鐘內用掌心按壓吸收。",
+    "kb.p2note": "用手按，不要用化妝棉摩擦——已經敏感的肌膚禁不起。",
+
+    "kb.p3role": "第三步 · 精華",
+    "kb.p3name": "Torriden Dive-In 低分子玻尿酸精華 · 50 ml",
+    "kb.p3what":
+      "五種分子大小的玻尿酸，包含能進到角質層較深處的低分子版本。這是韓國人在臉覺得「渴」而不是「痛」時買的那一瓶。",
+    "kb.p3how": "3–4 滴，早晚各一次，從臉的中心往外、再帶到脖子。",
+    "kb.p3note": "一定要再用乳霜收尾。玻尿酸會抓水，上面沒有封住，反而會讓臉更緊。",
+
+    "kb.p4role": "第四步 · 乳霜",
+    "kb.p4name": "AESTURA Atobarrier365 乳霜 Plus · 90 ml",
+    "kb.p4what":
+      "神經醯胺屏障乳霜，來自皮膚科雷射後會發的那條藥妝線。滋潤，但是吸收進去，不是浮在臉上。",
+    "kb.p4how": "兩顆豌豆大小，在掌心溫開後按壓上臉。早上薄薄一層，晚上厚一點。",
+    "kb.p4note": "早上塗太厚，防曬和底妝會起屑——厚的那層留給晚上。",
+
+    "kb.p5role": "第五步 · 防曬",
+    "kb.p5name": "Beauty of Joseon 米萃舒緩防曬 SPF50+ PA++++ · 50 ml + 10 ml 組",
+    "kb.p5what":
+      "讓韓系防曬在國外紅起來的那一條米萃取防曬：不泛白、不刺痛，上底妝也不會打架。",
+    "kb.p5how": "兩指節長（約 1.2 ml）塗滿臉與脖子，出門前 15 分鐘，戶外每 2–3 小時補一次。",
+    "kb.p5note": "坐在窗邊也算曬到。晚上記得洗乾淨。",
+
+    "kb.chipIH": "iHerb 連結即將上線",
+    "kb.chipOY": "Olive Young 連結即將上線",
+    "kb.shopNote":
+      "哪裡買：五個品牌都能透過 Olive Young Global 與 iHerb 寄送海外。這些連結正在申請設定中，通過後會出現在這裡——本頁不會把你導向只賣韓元、只寄韓國的商店。",
+
+    "kb.amtTitle": "該用多少",
+    "kb.amtSub": "用得多不等於用得好。以下份量是首爾皮膚科醫師會告訴你的量。",
+    "kb.amt1": "一顆豆子大小，先起泡",
+    "kb.amt2": "500 韓元硬幣大小，約 3–4 ml",
+    "kb.amt3": "3–4 滴",
+    "kb.amt4": "兩顆豌豆大小",
+    "kb.amt5": "兩指節長，約 1.2 ml",
+
+    "kb.amTitle": "早上，照順序",
+    "kb.pmTitle": "晚上，照順序",
+    "kb.am1": "溫水洗臉（油性肌可加少量洗面乳）",
+    "kb.am2": "化妝水——用掌心按壓",
+    "kb.am3": "精華——3–4 滴",
+    "kb.am4": "乳霜——薄薄一層",
+    "kb.am5": "防曬——出門前最後一步",
+    "kb.pm1": "洗面乳——30 秒，溫水",
+    "kb.pm2": "化妝水——臉上還微濕時",
+    "kb.pm3": "精華——3–4 滴",
+    "kb.pm4": "乳霜——厚一點",
+
+    "kb.mixTitle": "不要混著用的組合",
+    "kb.mixSub": "上面五步是為了鎮定與保濕。以下幾種搭配會把效果抵消掉。",
+    "kb.mix1": "同一晚用 A 醇、AHA/BHA 或維他命 C——請隔晚使用，不要疊在這套流程上。",
+    "kb.mix2": "每天卸妝油加洗面乳的二次清潔——除非你上防水彩妝，一次洗面乳就夠。",
+    "kb.mix3": "只擦精華不擦乳霜——玻尿酸需要有東西把它封住。",
+    "kb.mix4": "在防曬上面再塗乳霜——早上的順序裡，防曬永遠是最後一步。",
+
+    "kb.whoTitle": "適合誰",
+    "kb.whoSub": "乾燥、容易泛紅的肌膚——以及想先把順序定下來再買東西的人。",
+    "kb.who1": "洗完臉會緊，或冬天容易泛紅的人。",
+    "kb.who2": "剛開始保養、想先把順序定下來再買其他東西的人。",
+    "kb.who3": "不喜歡濃烈香味的人——這五樣都很淡。",
+    "kb.who4": "油性肌也可以：保留 1–3 步，乳霜只擦兩頰與眼周。",
+
+    "kb.faqTitle": "購買前須知",
+    "kb.f1q": "五樣都要買嗎？",
+    "kb.f1a":
+      "不用。順序比數量重要：清潔、水感保養、有效成分、封住水分，加上早上的防曬。如果只買兩樣，就買乳霜和防曬。",
+    "kb.f2q": "在韓國以外買得到嗎？",
+    "kb.f2a":
+      "五個品牌都能透過 Olive Young Global 與 iHerb 寄送海外。本頁的合作連結正在申請設定中，通過後會以新分頁開啟這些商店；各國價格與供貨情形不同。",
+    "kb.f3q": "可以跟 A 醇或酸類一起用嗎？",
+    "kb.f3a":
+      "可以，但請隔晚。這套流程是溫和保濕的基本盤——皮膚不刺痛時再用功效成分，乳霜和防曬每天都要。",
+
+    "kb.disclosure":
+      "聯盟行銷說明：上方合作連結上線後，部分為聯盟連結。若你透過它們購買，我們可能獲得少許佣金，對你的價格沒有任何影響，也不會改變我們的推薦。",
+    "kb.backTool": "回到預算工具",
+    "kb.backStore": "逛逛數位商品",
+
+    "meta.kbeautyTitle": "韓國護膚五步驟 — 洗面乳、化妝水、精華、乳霜、防曬",
+    "meta.kbeautyDesc":
+      "五步驟的韓國護膚流程：韓國人真正會回購的產品、每樣該用多少、早晚順序，以及哪些不要混著用。",
     "meta.homeTitle": "韓國旅遊預算估算器 — Cozy Minimalist Studio",
     "meta.homeDesc":
       "免費韓國旅遊預算計算機，同時顯示美元、台幣與韓元——住宿、餐飲、咖啡、交通與購物一頁搞定。另有可列印手帳與首爾指南。",

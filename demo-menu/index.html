@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>소반식당 · 메뉴</title>
+<meta name="description" content="성수동 소반식당의 다국어 QR 메뉴. 한국어 · English · 繁體中文 · 日本語.">
+<meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, follow">
+<!-- 제작 샘플: 실제 매장에 납품할 때 이 noindex 줄을 지우면 검색에 노출됩니다. -->
+<link rel="canonical" href="https://asiana1017-bit.github.io/demo-menu/">
+<link rel="icon" href="./img/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./img/hero.webp" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:title" content="소반식당 · 다국어 QR 메뉴">
+<meta property="og:description" content="한국어 · English · 繁體中文 · 日本語 — 스캔 한 번으로 손님 언어에 맞춰 바뀌는 메뉴.">
+<meta property="og:image" content="https://asiana1017-bit.github.io/demo-menu/img/hero.webp">
+<style>
+/* =========================================================================
+   SOBAN — 다국어 QR 메뉴 (제작 샘플)
+   외부 요청 0개: 폰트·스크립트·이미지 전부 로컬. 첫 화면 ~45KB.
+   ========================================================================= */
+:root{
+  --bg:#faf6f0; --bg-soft:#f3ece2; --card:#fffdfa;
+  --ink:#201b16; --ink-soft:#453c33; --muted:#6d6457;
+  --line:#e6dccc; --line-soft:#efe7db; --line-strong:#d5c7b2;
+  --accent:#b85c38; --accent-ink:#96431f; --accent-soft:#f5e3d8;
+  --sage:#6f7f63; --sage-soft:#e7ecdf;
+  --gold:#a9834a;
+  --shadow:0 18px 40px -28px rgba(56,38,22,.45);
+  --shadow-sm:0 2px 10px -6px rgba(56,38,22,.5);
+  --radius:18px; --radius-sm:12px;
+  --bar:58px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,
+    "Songti TC","Songti SC","Noto Serif TC","Noto Serif KR","Yu Mincho","Hiragino Mincho ProN",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","PingFang TC",
+    "Noto Sans KR","Noto Sans TC","Hiragino Sans","Yu Gothic",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#14110e; --bg-soft:#1b1713; --card:#1e1a16;
+    --ink:#f4ece1; --ink-soft:#ded3c5; --muted:#a99d8d;
+    --line:#322b23; --line-soft:#292219; --line-strong:#453b30;
+    --accent:#e08a63; --accent-ink:#f0a983; --accent-soft:#33231b;
+    --sage:#a3b394; --sage-soft:#242c1f;
+    --gold:#d3ac70;
+    --shadow:0 20px 40px -30px rgba(0,0,0,.9);
+    --shadow-sm:0 2px 10px -6px rgba(0,0,0,.8);
+  }
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+img{display:block;max-width:100%;height:auto;}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:.01em;line-height:1.25;}
+p{margin:0;}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+a{color:inherit;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;}
+}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* ---------------------------------------------------------------- topbar -- */
+.topbar{
+  position:sticky;top:0;z-index:40;height:var(--bar);
+  display:flex;align-items:center;gap:12px;
+  padding:0 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--line-soft);
+}
+@supports not (background:color-mix(in srgb,red 50%,blue)){
+  .topbar{background:var(--bg);}
+}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.1;margin-right:auto;}
+.brand b{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.02em;}
+.brand span{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:2px;}
+.langs{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--card);}
+.langs button{
+  padding:5px 9px;border-radius:999px;font-size:12px;font-weight:600;color:var(--muted);
+  letter-spacing:.01em;transition:background .18s,color .18s;white-space:nowrap;
+}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);}
+.langs button:not([aria-pressed="true"]):hover{background:var(--bg-soft);color:var(--ink);}
+
+@media (max-width:400px){
+  .topbar{padding:0 12px;gap:8px;}
+  .langs{padding:2px;}
+  .langs button{padding:5px 7px;font-size:11px;}
+  .brand b{font-size:16px;}
+  .infobar{padding:10px 14px;font-size:11.5px;}
+  .chips{padding:10px 14px;}
+  .wrap{padding:0 14px;}
+}
+
+/* ------------------------------------------------------------------ hero -- */
+.hero{position:relative;overflow:hidden;background:#241d17;}
+.hero-img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:saturate(1.02);}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,11,.15) 0%,rgba(18,14,11,.35) 45%,rgba(18,14,11,.82) 100%);}
+.hero-inner{
+  position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:min(78vh,560px);max-width:1120px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top) + 24px) 20px 22px;color:#fdf8f1;
+}
+.eyebrow{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;opacity:.8;margin-bottom:10px;}
+.hero h1{font-size:clamp(30px,8.6vw,52px);letter-spacing:.01em;text-shadow:0 2px 24px rgba(0,0,0,.35);}
+.hero .latin{font-size:11px;letter-spacing:.32em;text-transform:uppercase;opacity:.72;margin-top:8px;}
+.tagline{margin-top:12px;font-size:14.5px;line-height:1.55;max-width:32ch;opacity:.92;text-wrap:balance;}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+.quick a,.quick button{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:9px 14px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;
+  color:#fdf8f1;border:1px solid rgba(253,248,241,.34);
+  background:rgba(18,14,11,.32);backdrop-filter:blur(6px);
+  transition:background .18s,border-color .18s,transform .18s;
+}
+.quick a:hover,.quick button:hover{background:rgba(253,248,241,.16);border-color:rgba(253,248,241,.6);}
+.quick svg{width:15px;height:15px;flex:none;opacity:.92;}
+
+/* --------------------------------------------------------------- infobar -- */
+.infobar{
+  display:flex;align-items:center;gap:8px;
+  padding:11px 20px;font-size:12.5px;color:var(--muted);
+  background:var(--bg-soft);border-bottom:1px solid var(--line-soft);
+}
+.infobar .state{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink-soft);}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 3px color-mix(in srgb,var(--sage) 22%,transparent);}
+.is-closed .dot{background:var(--muted);box-shadow:0 0 0 3px color-mix(in srgb,var(--muted) 20%,transparent);}
+.is-break .dot{background:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 22%,transparent);}
+.infobar .sep{opacity:.45;}
+
+/* ----------------------------------------------------------------- chips -- */
+.chips{
+  position:sticky;top:var(--bar);z-index:30;
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:12px 20px;background:color-mix(in srgb,var(--bg) 94%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line-soft);
+}
+@supports not (background:color-mix(in srgb,red 50%,blue)){.chips{background:var(--bg);}}
+.chips::-webkit-scrollbar{display:none;}
+.chip{
+  flex:none;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  font-size:13px;font-weight:600;color:var(--ink-soft);background:var(--card);
+  transition:background .16s,color .16s,border-color .16s;
+}
+.chip:hover{border-color:var(--line-strong,#d5c7b2);}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink);}
+.chip.veg[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#fff;}
+
+/* ------------------------------------------------------------------ menu -- */
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;}
+.menu{padding:26px 0 8px;transition:opacity .16s;}
+.menu.is-fading{opacity:.25;}
+.section{padding:10px 0 26px;scroll-margin-top:calc(var(--bar) + 62px);}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;}
+.section-head h2{font-size:19px;letter-spacing:.02em;}
+.section-head .rule{flex:1;height:1px;background:var(--line);}
+.section-head .count{font-size:11px;color:var(--muted);letter-spacing:.08em;font-variant-numeric:tabular-nums;}
+.grid{display:grid;gap:14px;grid-template-columns:1fr;}
+@media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:16px;}}
+@media (min-width:960px){.grid{grid-template-columns:repeat(3,1fr);gap:18px;}}
+
+.dish{
+  background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;
+  animation:rise .32s ease both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+.dish-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft);}
+.dish-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.dish:hover .dish-media img{transform:scale(1.03);}
+.pin{
+  position:absolute;top:10px;left:10px;display:flex;gap:6px;
+}
+.tag{
+  display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;
+  font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  background:rgba(253,248,241,.92);color:#2a231c;box-shadow:0 1px 6px rgba(0,0,0,.18);
+}
+.tag.sig{background:#2a231c;color:#f7e7c9;}
+.tag.veg{background:#e7ecdf;color:#3f4b35;}
+.dish-body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:7px;flex:1;}
+.dish-head{display:flex;align-items:baseline;gap:10px;}
+.dish-head h3{font-size:16.5px;flex:1;min-width:0;}
+.price{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;letter-spacing:-.01em;}
+.desc{font-size:13px;line-height:1.55;color:var(--muted);}
+.dish-foot{margin-top:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:4px;}
+.spice{display:inline-flex;align-items:center;gap:1px;font-size:12px;line-height:1;}
+.spice i{font-style:normal;filter:grayscale(1);opacity:.22;}
+.spice i.on{filter:none;opacity:1;}
+.spice .lbl{margin-left:5px;font-size:11px;color:var(--muted);letter-spacing:.02em;}
+.allergens{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto;}
+.allergens span{
+  font-size:10.5px;color:var(--muted);border:1px solid var(--line);
+  padding:2px 7px;border-radius:999px;letter-spacing:.01em;
+}
+.empty{padding:30px 0 10px;color:var(--muted);font-size:14px;}
+
+/* ---------------------------------------------------------------- legend -- */
+.legend{margin:6px 0 0;padding:18px 18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);}
+.legend h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);font-weight:700;margin-bottom:10px;}
+.legend-rows{display:grid;gap:8px;}
+@media (min-width:640px){.legend-rows{grid-template-columns:1fr 1fr;gap:8px 24px;}}
+.legend-row{display:flex;gap:10px;font-size:12.5px;color:var(--ink-soft);align-items:baseline;}
+.legend-row b{flex:none;min-width:92px;font-weight:600;color:var(--ink);}
+.legend-note{margin-top:12px;font-size:11.5px;line-height:1.6;color:var(--muted);}
+
+/* ---------------------------------------------------------------- footer -- */
+.foot{margin-top:34px;padding:26px 0 94px;border-top:1px solid var(--line-soft);background:var(--bg-soft);}
+.foot-grid{display:grid;gap:16px;}
+@media (min-width:700px){.foot-grid{grid-template-columns:1.2fr 1fr 1fr;gap:28px;}}
+.foot h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);font-weight:700;margin-bottom:8px;}
+.foot p,.foot li{font-size:13px;line-height:1.7;color:var(--ink-soft);}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;}
+.foot li .k{display:inline-block;min-width:74px;font-size:12px;color:var(--muted);}
+.foot a{text-decoration:none;border-bottom:1px solid var(--line);}
+.foot a:hover{border-color:var(--accent);color:var(--accent-ink);}
+.sample-note{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.65;color:var(--muted);}
+.credit{margin-top:10px;font-size:11px;color:var(--muted);letter-spacing:.04em;}
+
+/* ------------------------------------------------------------ demo badge -- */
+.demo-badge{
+  position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:35;
+  display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;
+  font-size:10.5px;font-weight:600;letter-spacing:.02em;text-decoration:none;
+  color:var(--ink-soft);background:color-mix(in srgb,var(--card) 88%,transparent);
+  border:1px solid var(--line);box-shadow:0 6px 20px -14px rgba(0,0,0,.6);
+  backdrop-filter:blur(8px);opacity:.9;
+}
+@supports not (background:color-mix(in srgb,red 50%,blue)){.demo-badge{background:var(--card);}}
+.demo-badge:hover{opacity:1;color:var(--accent-ink);border-color:var(--accent);}
+.demo-badge b{font-weight:800;color:var(--accent-ink);}
+
+/* ------------------------------------------------------------------ sheet -- */
+dialog.sheet{
+  width:min(420px,calc(100vw - 28px));padding:0;border:1px solid var(--line);
+  border-radius:20px;background:var(--card);color:var(--ink);box-shadow:var(--shadow);
+}
+dialog.sheet::backdrop{background:rgba(20,16,12,.55);backdrop-filter:blur(3px);}
+.sheet-in{padding:20px 20px 22px;}
+.sheet-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.sheet-head h2{font-size:16px;flex:1;}
+.sheet-close{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);font-size:16px;line-height:1;color:var(--muted);}
+.sheet-close:hover{background:var(--bg-soft);color:var(--ink);}
+.kv{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line-soft);}
+.kv:first-of-type{border-top:0;}
+.kv .k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);min-width:82px;}
+.kv .v{font-family:var(--mono);font-size:15px;font-weight:600;letter-spacing:.03em;flex:1;word-break:break-all;}
+.copy{
+  flex:none;padding:6px 12px;border-radius:999px;border:1px solid var(--ink);
+  font-size:12px;font-weight:700;background:var(--ink);color:var(--bg);
+}
+.copy.is-done{background:var(--sage);border-color:var(--sage);color:#fff;}
+.sheet-hint{margin-top:8px;font-size:11.5px;line-height:1.6;color:var(--muted);}
+noscript p{margin:0;padding:14px 20px;background:var(--accent-soft);color:var(--accent-ink);font-size:13px;}
+</style>
+</head>
+<body class="menu-home">
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="SOBAN">
+    <b data-i18n="brandTop">소반식당</b>
+    <span>SOBAN · SEONGSU</span>
+  </a>
+  <div class="langs" role="group" aria-label="Language / 언어 / 語言 / 言語">
+    <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="./img/hero.webp" alt="" width="1500" height="937" fetchpriority="high" decoding="async">
+    <div class="hero-inner">
+      <p class="eyebrow" data-i18n="eyebrow">성수 · 2016년부터</p>
+      <h1 data-i18n="brand">소반식당</h1>
+      <p class="latin" data-i18n="latin">SOBAN KITCHEN</p>
+      <p class="tagline" data-i18n="tagline">매일 아침 우려낸 국물, 정갈한 한 상</p>
+      <div class="quick">
+        <button type="button" id="wifi-open" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2.5 8.5a15 15 0 0 1 19 0M6 12.2a10 10 0 0 1 12 0M9.4 15.9a5 5 0 0 1 5.2 0"/><circle cx="12" cy="19.4" r="1.2" fill="currentColor" stroke="none"/></svg>
+          <span data-i18n="wifi">매장 Wi-Fi</span>
+        </button>
+        <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%84%B1%EC%88%98%EC%9D%B4%EB%A1%9C7%EA%B8%B8%2024" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span data-i18n="naver">네이버 지도</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%84%B1%EC%88%98%EC%9D%B4%EB%A1%9C7%EA%B8%B8%2024" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c2.4 2.4 3.6 5.5 3.6 9S14.4 18.6 12 21c-2.4-2.4-3.6-5.5-3.6-9S9.6 5.4 12 3Z"/></svg>
+          <span data-i18n="google">구글 지도</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="infobar" id="infobar">
+    <span class="state"><span class="dot"></span><span id="state-text">영업 중</span></span>
+    <span class="sep">·</span>
+    <span data-i18n="hours">매일 11:00 – 21:30 · 브레이크 15:00 – 17:00</span>
+  </div>
+
+  <nav class="chips" id="chips" aria-label="Menu sections"></nav>
+
+  <div class="wrap">
+    <div class="menu" id="menu" aria-live="polite"></div>
+
+    <section class="legend" aria-labelledby="legend-title">
+      <h2 id="legend-title" data-i18n="legendTitle">표기 안내</h2>
+      <div class="legend-rows" id="legend-rows"></div>
+      <p class="legend-note" data-i18n="legendNote">같은 조리 공간에서 조리하므로 교차 접촉이 있을 수 있습니다. 알레르기가 심한 경우 직원에게 알려 주세요.</p>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <h3 data-i18n="visit">오시는 길</h3>
+        <p>서울 성동구 성수이로7길 24, 1층<br>Seongsu-dong 2-ga, Seongdong-gu, Seoul</p>
+      </div>
+      <div>
+        <h3 data-i18n="info">매장 정보</h3>
+        <ul>
+          <li><span class="k" data-i18n="hoursLabel">영업시간</span>11:00 – 21:30</li>
+          <li><span class="k" data-i18n="breakLabel">브레이크</span>15:00 – 17:00</li>
+          <li><span class="k" data-i18n="phoneLabel">전화</span><a href="tel:0200000000">02-0000-0000</a></li>
+          <li><span class="k" data-i18n="parkingLabel">주차</span><span data-i18n="parkingValue">건물 뒤 2대</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="goodToKnow">알아두기</h3>
+        <ul>
+          <li><span class="k" data-i18n="wifiLabel">Wi-Fi</span><a href="#wifi-open" id="wifi-link">SOBAN_GUEST</a></li>
+          <li><span class="k" data-i18n="payLabel">결제</span><span data-i18n="payValue">카드 · 간편결제</span></li>
+          <li><span class="k" data-i18n="langLabel">메뉴 언어</span><span data-i18n="langValue">한국어 · English · 繁體中文 · 日本語</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="sample-note" data-i18n="sampleNote">이 페이지는 제작 샘플입니다. 상호·주소·연락처·메뉴는 실제 매장 정보로 교체됩니다.</p>
+      <p class="credit">© 2026 SOBAN · menu page by Cozy Minimalist Studio</p>
+    </div>
+  </footer>
+</main>
+
+<a class="demo-badge" href="../" aria-label="Demo by Cozy Minimalist Studio">
+  <span>Demo by</span> <b>Cozy Minimalist Studio</b>
+</a>
+
+<dialog class="sheet" id="wifi-sheet" aria-labelledby="wifi-title">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <h2 id="wifi-title" data-i18n="wifi">매장 Wi-Fi</h2>
+      <button type="button" class="sheet-close" id="wifi-close" aria-label="Close">✕</button>
+    </div>
+    <div class="kv">
+      <span class="k" data-i18n="network">네트워크</span>
+      <span class="v">SOBAN_GUEST</span>
+      <button type="button" class="copy" data-copy="SOBAN_GUEST" data-i18n="copy">복사</button>
+    </div>
+    <div class="kv">
+      <span class="k" data-i18n="password">비밀번호</span>
+      <span class="v">soban2026</span>
+      <button type="button" class="copy" data-copy="soban2026" data-i18n="copy">복사</button>
+    </div>
+    <p class="sheet-hint" data-i18n="wifiHint">비밀번호는 매월 1일에 바뀝니다. 직원에게 물어보셔도 됩니다.</p>
+  </div>
+</dialog>
+
+<noscript>
+  <p>메뉴를 보려면 JavaScript가 필요합니다. · This menu needs JavaScript. · 此菜單需要啟用 JavaScript。 · メニューの表示には JavaScript が必要です。</p>
+</noscript>
+
+<script type="application/json" id="menu-data">
+{
+  "brand": {"ko":"소반식당","en":"SOBAN","zh":"小盤食堂","ja":"ソバン食堂"},
+  "ui": {
+    "ko": {
+      "docTitle":"소반식당 · 메뉴",
+      "docDesc":"성수동 소반식당의 다국어 QR 메뉴. 한국어 · English · 繁體中文 · 日本語.",
+      "brand":"소반식당","brandTop":"소반식당","latin":"SOBAN KITCHEN","eyebrow":"성수 · 2016년부터",
+      "tagline":"매일 아침 우려낸 국물, 정갈한 한 상",
+      "hours":"매일 11:00 – 21:30 · 브레이크 15:00 – 17:00",
+      "open":"영업 중","closed":"영업 종료","brk":"브레이크 타임",
+      "wifi":"매장 Wi-Fi","naver":"네이버 지도","google":"구글 지도",
+      "all":"전체","vegOnly":"채식만","vegFilter":"채식만 보기",
+      "signature":"시그니처","recommend":"추천","vegTag":"채식",
+      "legendTitle":"표기 안내",
+      "legendNote":"같은 조리 공간에서 조리하므로 교차 접촉이 있을 수 있습니다. 알레르기가 심한 경우 직원에게 알려 주세요.",
+      "spiceLabel":"맵기","allergenLabel":"알레르기",
+      "visit":"오시는 길","info":"매장 정보","goodToKnow":"알아두기",
+      "hoursLabel":"영업시간","breakLabel":"브레이크","phoneLabel":"전화","parkingLabel":"주차",
+      "parkingValue":"건물 뒤 2대","wifiLabel":"Wi-Fi","payLabel":"결제","payValue":"카드 · 간편결제",
+      "langLabel":"메뉴 언어","langValue":"한국어 · English · 繁體中文 · 日本語",
+      "sampleNote":"이 페이지는 제작 샘플입니다. 상호·주소·연락처·메뉴는 실제 매장 정보로 교체됩니다.",
+      "network":"네트워크","password":"비밀번호","copy":"복사","copied":"복사됨",
+      "wifiHint":"비밀번호는 매월 1일에 바뀝니다. 직원에게 물어보셔도 됩니다.",
+      "empty":"표시할 메뉴가 없습니다.",
+      "spiceNames":["순한맛","약간 매움","매움","아주 매움"]
+    },
+    "en": {
+      "docTitle":"SOBAN · Menu",
+      "docDesc":"Multilingual QR menu of SOBAN Korean Kitchen, Seongsu, Seoul — 한국어 · English · 繁體中文 · 日本語.",
+      "brand":"SOBAN Korean Kitchen","brandTop":"SOBAN","latin":"Seongsu · Seoul","eyebrow":"Since 2016",
+      "tagline":"Broths simmered every morning, served with care",
+      "hours":"Daily 11:00 – 21:30 · Break 15:00 – 17:00",
+      "open":"Open now","closed":"Closed","brk":"Break time",
+      "wifi":"Wi-Fi","naver":"Naver Map","google":"Google Maps",
+      "all":"All","vegOnly":"Vegetarian","vegFilter":"Vegetarian only",
+      "signature":"Signature","recommend":"Staff pick","vegTag":"Veg",
+      "legendTitle":"How to read",
+      "legendNote":"All dishes are cooked in one kitchen, so cross-contact is possible. Tell our staff if you have a severe allergy.",
+      "spiceLabel":"Spice","allergenLabel":"Allergens",
+      "visit":"Find us","info":"Hours & contact","goodToKnow":"Good to know",
+      "hoursLabel":"Hours","breakLabel":"Break","phoneLabel":"Phone","parkingLabel":"Parking",
+      "parkingValue":"2 cars behind","wifiLabel":"Wi-Fi","payLabel":"Payment","payValue":"Card · Mobile pay",
+      "langLabel":"Menu languages","langValue":"한국어 · English · 繁體中文 · 日本語",
+      "sampleNote":"This is a production sample. Name, address, contact and menu are replaced with the real store's details.",
+      "network":"Network","password":"Password","copy":"Copy","copied":"Copied",
+      "wifiHint":"The password changes on the 1st of each month. Just ask our staff.",
+      "empty":"No dishes to show.",
+      "spiceNames":["Mild","Mildly spicy","Spicy","Very spicy"]
+    },
+    "zh": {
+      "docTitle":"小盤食堂 · 菜單",
+      "docDesc":"首爾聖水洞小盤食堂的多語 QR 菜單 — 한국어 · English · 繁體中文 · 日本語.",
+      "brand":"小盤食堂","brandTop":"小盤食堂","latin":"SOBAN KITCHEN","eyebrow":"聖水 · 2016 年開業",
+      "tagline":"每日清晨慢熬湯底，端上一桌講究",
+      "hours":"每日 11:00 – 21:30 · 休息 15:00 – 17:00",
+      "open":"營業中","closed":"休息中","brk":"休息時間",
+      "wifi":"店內 Wi-Fi","naver":"Naver 地圖","google":"Google 地圖",
+      "all":"全部","vegOnly":"素食","vegFilter":"只看素食",
+      "signature":"招牌","recommend":"推薦","vegTag":"素",
+      "legendTitle":"標示說明",
+      "legendNote":"所有料理於同一廚房製作，可能會有交叉接觸。若有嚴重過敏，請告知服務人員。",
+      "spiceLabel":"辣度","allergenLabel":"過敏原",
+      "visit":"如何前往","info":"營業資訊","goodToKnow":"小提醒",
+      "hoursLabel":"營業時間","breakLabel":"休息","phoneLabel":"電話","parkingLabel":"停車",
+      "parkingValue":"後方 2 格","wifiLabel":"Wi-Fi","payLabel":"付款","payValue":"信用卡 · 行動支付",
+      "langLabel":"菜單語言","langValue":"한국어 · English · 繁體中文 · 日本語",
+      "sampleNote":"此頁為製作樣本，店名、地址、聯絡方式與菜單將替換為實際店家資訊。",
+      "network":"網路名稱","password":"密碼","copy":"複製","copied":"已複製",
+      "wifiHint":"密碼於每月 1 日更新，也可直接詢問服務人員。",
+      "empty":"目前沒有可顯示的菜單。",
+      "spiceNames":["不辣","微辣","中辣","大辣"]
+    },
+    "ja": {
+      "docTitle":"ソバン食堂 · メニュー",
+      "docDesc":"ソウル聖水のソバン食堂の多言語 QR メニュー — 한국어 · English · 繁體中文 · 日本語.",
+      "brand":"ソバン食堂","brandTop":"ソバン食堂","latin":"SOBAN KITCHEN","eyebrow":"聖水 · 2016 年創業",
+      "tagline":"毎朝炊く出汁と、丁寧な一膳",
+      "hours":"毎日 11:00 – 21:30 · 中休み 15:00 – 17:00",
+      "open":"営業中","closed":"営業時間外","brk":"中休み",
+      "wifi":"店内 Wi-Fi","naver":"Naver マップ","google":"Google マップ",
+      "all":"すべて","vegOnly":"ベジ","vegFilter":"ベジタリアンのみ",
+      "signature":"看板","recommend":"おすすめ","vegTag":"ベジ",
+      "legendTitle":"表示について",
+      "legendNote":"同じ厨房で調理しているため、交差接触の可能性があります。重度のアレルギーがある場合はスタッフにお伝えください。",
+      "spiceLabel":"辛さ","allergenLabel":"アレルゲン",
+      "visit":"アクセス","info":"店舗情報","goodToKnow":"ご案内",
+      "hoursLabel":"営業時間","breakLabel":"中休み","phoneLabel":"電話","parkingLabel":"駐車場",
+      "parkingValue":"建物裏 2 台","wifiLabel":"Wi-Fi","payLabel":"お支払い","payValue":"カード・QR 決済",
+      "langLabel":"メニュー言語","langValue":"한국어 · English · 繁體中文 · 日本語",
+      "sampleNote":"このページは制作サンプルです。店名・住所・連絡先・メニューは実際の店舗情報に差し替えます。",
+      "network":"ネットワーク","password":"パスワード","copy":"コピー","copied":"コピー済",
+      "wifiHint":"パスワードは毎月1日に変わります。スタッフにお尋ねください。",
+      "empty":"表示できるメニューがありません。",
+      "spiceNames":["辛くない","少し辛い","辛い","とても辛い"]
+    }
+  },
+  "sections": [
+    {"id":"signature","name":{"ko":"시그니처","en":"Signature","zh":"招牌","ja":"看板メニュー"}},
+    {"id":"soup","name":{"ko":"탕 · 국","en":"Soups","zh":"湯品","ja":"スープ"}},
+    {"id":"jeon","name":{"ko":"전 · 안주","en":"Pancakes & sides","zh":"煎餅與小菜","ja":"チヂミと一品"}},
+    {"id":"meal","name":{"ko":"식사 · 음료","en":"Noodles, rice & drinks","zh":"麵飯與飲品","ja":"麺・ごはん・飲み物"}}
+  ],
+  "allergens": {
+    "pork":{"ko":"돼지고기","en":"Pork","zh":"豬肉","ja":"豚肉"},
+    "shellfish":{"ko":"조개·새우","en":"Shellfish","zh":"甲殼類","ja":"貝・えび"},
+    "fish":{"ko":"생선","en":"Fish","zh":"魚類","ja":"魚"},
+    "egg":{"ko":"달걀","en":"Egg","zh":"蛋","ja":"卵"},
+    "wheat":{"ko":"밀","en":"Wheat","zh":"小麥","ja":"小麦"},
+    "soy":{"ko":"대두","en":"Soy","zh":"大豆","ja":"大豆"},
+    "nut":{"ko":"견과","en":"Nuts","zh":"堅果","ja":"ナッツ"},
+    "sesame":{"ko":"참깨·들깨","en":"Sesame","zh":"芝麻","ja":"ごま"}
+  },
+  "items": [
+    {"id":"gamjatang","img":"gamjatang","price":13000,"section":"signature","spicy":2,"tags":["signature"],"allergens":["pork","soy","sesame"],
+      "name":{"ko":"소반 감자탕 (1인)","en":"Gamjatang, pork bone soup (1)","zh":"馬鈴薯排骨湯（1人）","ja":"カムジャタン（1人前）"},
+      "desc":{"ko":"돼지 등뼈를 6시간 끓여 낸 진한 국물에 통감자, 들깨가루, 깻잎을 올렸습니다.",
+              "en":"Pork spine simmered for six hours with whole potatoes, perilla seed powder and perilla leaves.",
+              "zh":"豬脊骨熬煮六小時的濃湯，加入整顆馬鈴薯、紫蘇籽粉與芝麻葉。",
+              "ja":"豚の背骨を6時間煮込んだ濃厚スープに、丸ごとじゃがいも、エゴマ粉、エゴマの葉を。"}},
+    {"id":"sobansang","img":"hero","price":32000,"section":"signature","spicy":1,"tags":["recommend"],"allergens":["pork","shellfish","egg","wheat","soy","sesame"],
+      "name":{"ko":"소반 한 상 (2인)","en":"SOBAN table for two","zh":"雙人套餐","ja":"二人膳"},
+      "desc":{"ko":"감자탕에 손만두·김치전·식혜 2잔, 곁들임 6종이 함께 나갑니다.",
+              "en":"Gamjatang with handmade dumplings, kimchi pancake, two sikhye and six side dishes.",
+              "zh":"馬鈴薯排骨湯，附手工餃子、泡菜煎餅、兩杯甜米釀與六款小菜。",
+              "ja":"カムジャタンに手作り餃子、キムチチヂミ、シッケ2杯、副菜6品付き。"}},
+    {"id":"haejangguk","img":"haejangguk","price":12000,"section":"soup","spicy":2,"tags":[],"allergens":["pork","soy","sesame"],
+      "name":{"ko":"뼈해장국","en":"Bone hangover soup","zh":"豬骨醒酒湯","ja":"骨スープの二日酔い汁"},
+      "desc":{"ko":"얼큰한 국물에 우거지와 들깨, 갓 지은 밥 한 공기 기본 제공.",
+              "en":"Spicy pork-bone broth with dried radish greens and perilla. Steamed rice included.",
+              "zh":"香辣豬骨湯配乾蘿蔔葉與紫蘇，附白飯一碗。",
+              "ja":"ピリ辛の骨スープに干し大根葉とエゴマ。ごはん付き。"}},
+    {"id":"guksu","img":"guksu","price":8500,"section":"meal","spicy":0,"tags":[],"allergens":["fish","egg","wheat"],
+      "name":{"ko":"잔치국수","en":"Janchi guksu, warm noodle soup","zh":"溫拌細麵","ja":"チャンチククス"},
+      "desc":{"ko":"멸치·다시마 육수에 얇은 밀면, 애호박과 계란 지단을 고명으로.",
+              "en":"Thin wheat noodles in anchovy-kelp broth with zucchini and egg strips.",
+              "zh":"以鯷魚與昆布高湯搭配細麵，佐節瓜絲與蛋絲。",
+              "ja":"煮干しと昆布の出汁に細麺、ズッキーニと錦糸卵を添えて。"}},
+    {"id":"kimchijeon","img":"kimchijeon","price":12000,"section":"jeon","spicy":1,"tags":[],"allergens":["shellfish","wheat","sesame"],
+      "name":{"ko":"김치전","en":"Kimchi pancake","zh":"泡菜煎餅","ja":"キムチチヂミ"},
+      "desc":{"ko":"3일 숙성 김치를 듬뿍 넣어 겉은 바삭하게 부쳐 냈습니다.",
+              "en":"Three-day fermented kimchi, pan-fried crisp at the edge and tender inside.",
+              "zh":"加入醃製三日的泡菜，外層酥脆、內裡濕潤。",
+              "ja":"3日漬け込んだキムチをたっぷり。外はカリッと中はしっとり。"}},
+    {"id":"dotorimuk","img":"dotorimuk","price":10000,"section":"jeon","spicy":1,"tags":["veg"],"allergens":["soy","sesame"],
+      "name":{"ko":"도토리묵무침","en":"Acorn jelly salad","zh":"橡實涼粉拌菜","ja":"トトリムク和え"},
+      "desc":{"ko":"국내산 도토리묵에 새콤한 양념과 미나리, 김가루를 올렸습니다.",
+              "en":"Korean acorn jelly with a tangy dressing, water dropwort and seaweed flakes.",
+              "zh":"韓國產橡實涼粉，佐酸甜醬汁、水芹與海苔粉。",
+              "ja":"国産トトリムクに甘酸っぱいタレ、セリ、海苔を。"}},
+    {"id":"mandu","img":"mandu","price":8000,"section":"jeon","spicy":0,"tags":[],"allergens":["pork","wheat","soy"],
+      "name":{"ko":"손만두 (6개)","en":"Handmade dumplings (6)","zh":"手工餃子（6顆）","ja":"手作り餃子（6個）"},
+      "desc":{"ko":"매일 아침 빚는 김치만두, 얇은 피에 촉촉한 속.",
+              "en":"Kimchi dumplings folded each morning — thin skin, juicy filling.",
+              "zh":"每日現包的泡菜餃子，皮薄餡多。",
+              "ja":"毎朝包むキムチ餃子。薄皮にジューシーな餡。"}},
+    {"id":"omelette","img":"omelette","price":9000,"section":"jeon","spicy":0,"tags":["veg"],"allergens":["egg","soy"],
+      "name":{"ko":"계란말이","en":"Rolled omelette","zh":"厚蛋捲","ja":"卵焼き"},
+      "desc":{"ko":"부드럽게 말아 낸 계란말이에 쪽파를 넣었습니다. 아이들도 잘 먹어요.",
+              "en":"Softly rolled egg with chives — a favourite with kids.",
+              "zh":"軟嫩蛋捲加入細蔥，小朋友也喜歡。",
+              "ja":"ふんわり巻いた卵焼きに小ねぎを。お子さまにも。"}},
+    {"id":"sikhye","img":"sikhye","price":4500,"section":"meal","spicy":0,"tags":["veg"],"allergens":["nut"],
+      "name":{"ko":"수제 식혜","en":"House sikhye","zh":"自製甜米釀","ja":"自家製シッケ"},
+      "desc":{"ko":"엿기름으로 삭힌 우리 식혜, 잣을 고명으로 올렸습니다.",
+              "en":"Sweet rice drink fermented with malt, topped with pine nuts.",
+              "zh":"以麥芽發酵的甜米釀，撒上松子。",
+              "ja":"麦芽で発酵させた甘い米の飲み物。松の実を浮かべて。"}}
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  var DATA = JSON.parse(document.getElementById("menu-data").textContent);
+  var LANGS = ["ko", "en", "zh", "ja"];
+  var LANG_ATTR = { ko: "ko", en: "en", zh: "zh-Hant", ja: "ja" };
+  var state = { lang: initialLang(), section: "all", veg: false };
+
+  /* ---------------------------------------------------------------- helpers */
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function ui(key) {
+    var pack = DATA.ui[state.lang] || DATA.ui.en;
+    return pack[key] != null ? pack[key] : (DATA.ui.en[key] || key);
+  }
+  function loc(obj) { return obj[state.lang] || obj.en; }
+  function money(n) { return "₩" + n.toLocaleString("ko-KR"); }
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  /* Language choice: ?lang= > saved > browser > English */
+  function initialLang() {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q && LANGS.indexOf(q.toLowerCase()) !== -1) return q.toLowerCase();
+    try {
+      var saved = localStorage.getItem("soban-lang");
+      if (saved && LANGS.indexOf(saved) !== -1) return saved;
+    } catch (e) { /* private mode */ }
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+    nav = nav.toLowerCase();
+    if (nav.indexOf("ko") === 0) return "ko";
+    if (nav.indexOf("ja") === 0) return "ja";
+    if (nav.indexOf("zh") === 0) return "zh";
+    return "en";
+  }
+
+  /* ----------------------------------------------------------------- render */
+  function renderChips() {
+    var box = $("#chips");
+    var tabs = [{ id: "all", label: ui("all") }].concat(
+      DATA.sections.map(function (s) { return { id: s.id, label: loc(s.name) }; })
+    );
+    box.innerHTML = tabs.map(function (tab) {
+      return '<button type="button" class="chip" data-section="' + tab.id + '" aria-pressed="' +
+        (state.section === tab.id) + '">' + esc(tab.label) + "</button>";
+    }).join("") +
+    '<button type="button" class="chip veg" data-veg="1" aria-pressed="' + state.veg + '" ' +
+      'aria-label="' + esc(ui("vegFilter")) + '">' + esc(ui("vegOnly")) + "</button>";
+  }
+
+  function spiceHTML(level) {
+    var names = ui("spiceNames");
+    if (!level) {
+      return '<span class="spice"><span class="lbl" style="margin-left:0">' + esc(names[0]) + "</span></span>";
+    }
+    var out = "";
+    for (var i = 0; i < 3; i++) out += '<i class="' + (i < level ? "on" : "") + '">🌶</i>';
+    return '<span class="spice" title="' + esc(names[level]) + '">' + out +
+      '<span class="lbl">' + esc(names[level]) + "</span></span>";
+  }
+
+  function cardHTML(item) {
+    var tags = item.tags.map(function (tag) {
+      if (tag === "signature") return '<span class="tag sig">' + esc(ui("signature")) + "</span>";
+      if (tag === "recommend") return '<span class="tag sig">' + esc(ui("recommend")) + "</span>";
+      if (tag === "veg") return '<span class="tag veg">' + esc(ui("vegTag")) + "</span>";
+      return "";
+    }).join("");
+    var alr = item.allergens.map(function (key) {
+      return "<span>" + esc(loc(DATA.allergens[key])) + "</span>";
+    }).join("");
+    return '<article class="dish" data-veg="' + (item.tags.indexOf("veg") !== -1) + '">' +
+      '<div class="dish-media">' +
+        '<img src="./img/' + item.img + '.webp" alt="' + esc(loc(item.name)) + '" width="800" height="600" loading="lazy" decoding="async">' +
+        '<div class="pin">' + tags + "</div>" +
+      "</div>" +
+      '<div class="dish-body">' +
+        '<div class="dish-head"><h3>' + esc(loc(item.name)) + '</h3><span class="price">' + money(item.price) + "</span></div>" +
+        '<p class="desc">' + esc(loc(item.desc)) + "</p>" +
+        '<div class="dish-foot">' + spiceHTML(item.spicy) +
+          '<span class="allergens">' + alr + "</span></div>" +
+      "</div></article>";
+  }
+
+  function renderMenu() {
+    var host = $("#menu");
+    var visible = DATA.items.filter(function (item) {
+      if (state.section !== "all" && item.section !== state.section) return false;
+      if (state.veg && item.tags.indexOf("veg") === -1) return false;
+      return true;
+    });
+    if (!visible.length) { host.innerHTML = '<p class="empty">' + esc(ui("empty")) + "</p>"; return; }
+
+    var groups = state.section === "all" ? DATA.sections
+      : DATA.sections.filter(function (s) { return s.id === state.section; });
+
+    host.innerHTML = groups.map(function (section) {
+      var items = visible.filter(function (i) { return i.section === section.id; });
+      if (!items.length) return "";
+      return '<section class="section" id="sec-' + section.id + '">' +
+        '<div class="section-head"><h2>' + esc(loc(section.name)) + "</h2>" +
+          '<span class="rule"></span><span class="count">' + String(items.length).padStart(2, "0") + "</span></div>" +
+        '<div class="grid">' + items.map(cardHTML).join("") + "</div></section>";
+    }).join("");
+  }
+
+  function renderLegend() {
+    var names = ui("spiceNames");
+    $("#legend-rows").innerHTML =
+      '<div class="legend-row"><b>' + esc(ui("spiceLabel")) + "</b><span>" + names.join(" · ") + "</span></div>" +
+      '<div class="legend-row"><b>' + esc(ui("allergenLabel")) + "</b><span>" +
+        Object.keys(DATA.allergens).map(function (k) { return esc(loc(DATA.allergens[k])); }).join(" · ") +
+      "</span></div>";
+  }
+
+  function applyLang() {
+    document.documentElement.lang = LANG_ATTR[state.lang];
+    document.title = ui("docTitle");
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", ui("docDesc"));
+
+    $$("[data-i18n]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n");
+      // brand stays inside <h1> and topbar only
+      el.textContent = ui(key);
+    });
+    $$(".langs button").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === state.lang));
+    });
+    renderChips();
+    renderMenu();
+    renderLegend();
+    updateStatus();
+    var s = $(".demo-badge"); // keep badge label in English on purpose
+    if (s) s.setAttribute("aria-label", "Demo by Cozy Minimalist Studio");
+  }
+
+  function switchLang(lang) {
+    if (LANGS.indexOf(lang) === -1 || lang === state.lang) return;
+    state.lang = lang;
+    try { localStorage.setItem("soban-lang", lang); } catch (e) { /* ignore */ }
+    var menu = $("#menu");
+    menu.classList.add("is-fading");
+    window.setTimeout(function () {
+      applyLang();
+      menu.classList.remove("is-fading");
+    }, 90);
+  }
+
+  /* --------------------------------------------------------- opening hours */
+  function seoulMinutes() {
+    try {
+      var parts = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Seoul", hour: "2-digit", minute: "2-digit", hour12: false
+      }).format(new Date()).split(":");
+      return parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+    } catch (e) {
+      var d = new Date();
+      return d.getHours() * 60 + d.getMinutes();
+    }
+  }
+  function updateStatus() {
+    var now = seoulMinutes(), bar = $("#infobar"), text = $("#state-text");
+    var cls = "", label = ui("open");
+    if (now >= 660 && now < 900) { cls = ""; label = ui("open"); }
+    else if (now >= 900 && now < 1020) { cls = "is-break"; label = ui("brk"); }
+    else if (now >= 1020 && now < 1290) { cls = ""; label = ui("open"); }
+    else { cls = "is-closed"; label = ui("closed"); }
+    bar.className = "infobar " + cls;
+    text.textContent = label;
+  }
+
+  /* --------------------------------------------------------------- wi-fi UI */
+  function copyText(value, btn) {
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = ui("copied");
+      btn.classList.add("is-done");
+      window.setTimeout(function () { btn.textContent = old; btn.classList.remove("is-done"); }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var t = document.createElement("textarea");
+      t.value = value; t.setAttribute("readonly", "");
+      t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = value; }
+      document.body.removeChild(t);
+    }
+  }
+
+  /* ------------------------------------------------------------------ init */
+  document.addEventListener("click", function (ev) {
+    var langBtn = ev.target.closest(".langs button");
+    if (langBtn) { switchLang(langBtn.getAttribute("data-lang")); return; }
+
+    var chip = ev.target.closest(".chip");
+    if (chip) {
+      if (chip.hasAttribute("data-veg")) state.veg = !state.veg;
+      else state.section = chip.getAttribute("data-section");
+      renderChips();
+      renderMenu();
+      return;
+    }
+
+    var copyBtn = ev.target.closest(".copy");
+    if (copyBtn) { copyText(copyBtn.getAttribute("data-copy"), copyBtn); return; }
+
+    if (ev.target.closest("#wifi-open") || ev.target.closest("#wifi-link")) {
+      ev.preventDefault();
+      var sheet = $("#wifi-sheet");
+      if (typeof sheet.showModal === "function") sheet.showModal();
+      else sheet.setAttribute("open", "");
+      return;
+    }
+    if (ev.target.closest("#wifi-close")) {
+      var s = $("#wifi-sheet");
+      if (typeof s.close === "function") s.close(); else s.removeAttribute("open");
+    }
+  });
+
+  $("#wifi-sheet").addEventListener("click", function (ev) {
+    if (ev.target === this) this.close();
+  });
+
+  applyLang();
+  window.setInterval(updateStatus, 60000);
+})();
+</script>
+</body>
+</html>
