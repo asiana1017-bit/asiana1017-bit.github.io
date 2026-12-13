@@ -219,6 +219,12 @@ small { font-size: .82rem; }
   .nav { order: 0; width: auto; overflow: visible; }
 }
 
+@media (min-width: 780px) and (max-width: 1020px) {
+  .brand-text small { display: none; }
+  .nav { gap: .85rem; }
+  .nav a { font-size: .86rem; }
+}
+
 @media (max-width: 520px) {
   .brand-text small { display: none; }
   .brand-text strong { font-size: .95rem; }
