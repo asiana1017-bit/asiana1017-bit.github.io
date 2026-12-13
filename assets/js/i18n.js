@@ -225,6 +225,7 @@ window.I18N = {
       "Where to buy: all five brands ship internationally through Olive Young Global and iHerb. We are setting those links up and they will appear here once approved — this page never sends you to a Korean-only store with a won price.",
 
     "kb.amtTitle": "How much to use",
+    "kb.amtHead": "Small amounts, in the right order.",
     "kb.amtSub": "More product is not better product. These amounts are what a dermatologist in Seoul would tell you.",
     "kb.amt1": "A bean-sized amount, lathered",
     "kb.amt2": "A 500-won coin-sized puddle, about 3–4 ml",
@@ -245,16 +246,18 @@ window.I18N = {
     "kb.pm4": "Cream — a generous layer",
 
     "kb.mixTitle": "What not to mix",
-    "kb.mixSub": "The five steps above are built to calm and hydrate. These are the combinations that undo it.",
+    "kb.mixHead": "Four combinations that undo the routine.",
+    "kb.mixSub": "The five steps above are built to calm and hydrate. Keep these apart and it keeps working.",
     "kb.mix1": "Retinol, AHA/BHA or vitamin C on the same night — alternate nights instead of layering them on top of this routine.",
     "kb.mix2": "Oil cleansing plus foam cleansing every day — one cleanser is enough unless you wear waterproof makeup.",
     "kb.mix3": "Serum with no cream on top — hyaluronic acid needs something to seal it in.",
     "kb.mix4": "Cream over sunscreen — in the morning, sunscreen is always the last step.",
 
     "kb.whoTitle": "Who this routine is for",
-    "kb.whoSub": "Dry, easily annoyed skin — and anyone who wants the order settled before buying more.",
+    "kb.whoHead": "Dry, easily annoyed skin.",
+    "kb.whoSub": "And anyone who wants the order settled before buying more.",
     "kb.who1": "Skin that feels tight after washing, or flushes easily in winter.",
-    "kb.who2": "Anyone starting from zero who wants the order settled before buying more.",
+    "kb.who2": "Anyone starting from zero: this is the order, before you add anything else.",
     "kb.who3": "People who dislike strong fragrance — all five are mild.",
     "kb.who4": "Oily skin too: keep steps 1–3 and use the cream only on cheeks and around the eyes.",
 
@@ -499,6 +502,7 @@ window.I18N = {
       "哪裡買：五個品牌都能透過 Olive Young Global 與 iHerb 寄送海外。這些連結正在申請設定中，通過後會出現在這裡——本頁不會把你導向只賣韓元、只寄韓國的商店。",
 
     "kb.amtTitle": "該用多少",
+    "kb.amtHead": "份量少一點，順序對一點。",
     "kb.amtSub": "用得多不等於用得好。以下份量是首爾皮膚科醫師會告訴你的量。",
     "kb.amt1": "一顆豆子大小，先起泡",
     "kb.amt2": "500 韓元硬幣大小，約 3–4 ml",
@@ -519,16 +523,18 @@ window.I18N = {
     "kb.pm4": "乳霜——厚一點",
 
     "kb.mixTitle": "不要混著用的組合",
-    "kb.mixSub": "上面五步是為了鎮定與保濕。以下幾種搭配會把效果抵消掉。",
+    "kb.mixHead": "會把效果抵銷的四種組合。",
+    "kb.mixSub": "上面五步是為了鎮定與保濕。避開這幾種搭配，效果才留得住。",
     "kb.mix1": "同一晚用 A 醇、AHA/BHA 或維他命 C——請隔晚使用，不要疊在這套流程上。",
     "kb.mix2": "每天卸妝油加洗面乳的二次清潔——除非你上防水彩妝，一次洗面乳就夠。",
     "kb.mix3": "只擦精華不擦乳霜——玻尿酸需要有東西把它封住。",
     "kb.mix4": "在防曬上面再塗乳霜——早上的順序裡，防曬永遠是最後一步。",
 
     "kb.whoTitle": "適合誰",
-    "kb.whoSub": "乾燥、容易泛紅的肌膚——以及想先把順序定下來再買東西的人。",
+    "kb.whoHead": "乾燥、容易泛紅的肌膚。",
+    "kb.whoSub": "以及想先把順序定下來、再買其他東西的人。",
     "kb.who1": "洗完臉會緊，或冬天容易泛紅的人。",
-    "kb.who2": "剛開始保養、想先把順序定下來再買其他東西的人。",
+    "kb.who2": "剛開始保養的人：先照這個順序，其他東西之後再加。",
     "kb.who3": "不喜歡濃烈香味的人——這五樣都很淡。",
     "kb.who4": "油性肌也可以：保留 1–3 步，乳霜只擦兩頰與眼周。",
 
