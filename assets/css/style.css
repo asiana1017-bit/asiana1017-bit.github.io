@@ -1027,10 +1027,12 @@ body[data-lang="zh"] .kb-hero h1 {
   font-size: clamp(1.8rem, 6.6vw, 2.4rem);
   line-height: 1.3;
   letter-spacing: 0;
-  max-width: none;
 }
 @media (min-width: 860px) {
-  body[data-lang="zh"] .kb-hero h1 { font-size: clamp(2rem, 3.3vw, 2.85rem); }
+  body[data-lang="zh"] .kb-hero h1 {
+    font-size: clamp(2rem, 3.3vw, 2.85rem);
+    max-width: min(40rem, 56%);
+  }
 }
 
 .grid-steps { display: grid; gap: 1.1rem; }
