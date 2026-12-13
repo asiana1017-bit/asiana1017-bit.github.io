@@ -1,0 +1,160 @@
+{
+  "updated": "2026-12-14",
+  "store": {
+    "name": "asiana7",
+    "url": "https://asiana7.gumroad.com"
+  },
+  "products": [
+    {
+      "id": "cozy-minimalist-4k-wallpapers",
+      "status": "live",
+      "category": { "en": "Wallpapers", "zh": "桌布" },
+      "price": 4.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/cozy-minimalist-4k-wallpapers",
+      "image": "product-wallpapers",
+      "title": {
+        "en": "Cozy Minimalist 4K Wallpaper Pack",
+        "zh": "Cozy Minimalist 4K 桌布包"
+      },
+      "summary": {
+        "en": "Six original 4K landscapes and still lifes for a calmer screen — winter cabin, ceramic morning, misty mountain, sage shadows, terracotta arch and a starry lake.",
+        "zh": "六張原創 4K 風景與靜物桌布，讓螢幕安靜下來——冬日小屋、陶杯早晨、霧中山景、鼠尾草光影、陶土拱門與星空湖泊。"
+      },
+      "details": {
+        "en": [
+          "7 files · 3840 × 2160 PNG (16:9)",
+          "Desktop, laptop, tablet and phone friendly",
+          "Instant download, lifetime access in your Gumroad library"
+        ],
+        "zh": [
+          "7 個檔案 · 3840 × 2160 PNG（16:9）",
+          "適用桌機、筆電、平板與手機",
+          "即時下載，檔案永久保存在 Gumroad 書櫃"
+        ]
+      }
+    },
+    {
+      "id": "2027-minimalist-planner",
+      "status": "live",
+      "category": { "en": "Planner", "zh": "手帳" },
+      "price": 6.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/2027-minimalist-planner",
+      "image": "product-planner",
+      "title": {
+        "en": "2027 Minimalist Daily & Habit Planner",
+        "zh": "2027 極簡每日與習慣手帳"
+      },
+      "summary": {
+        "en": "26 printable A4 pages: dated 2027 calendars, weekly plans, daily time-blocks, a 31-day habit tracker and a simple budget log.",
+        "zh": "26 頁 A4 可列印：2027 年逐月行事曆、週計畫、每日時間區塊、31 天習慣追蹤與簡單記帳。"
+      },
+      "details": {
+        "en": [
+          "12 dated monthly calendars, January – December 2027",
+          "Weekly plan + priority matrix, daily top 3 and time-blocks",
+          "31-day habit tracker and a one-page budget log",
+          "Print at home, or write on it in GoodNotes on iPad"
+        ],
+        "zh": [
+          "2027 年 1–12 月逐月行事曆",
+          "週計畫＋優先矩陣、每日三件事與時間區塊",
+          "31 天習慣追蹤與單頁記帳表",
+          "可在家列印，或在 iPad 的 GoodNotes 上書寫"
+        ]
+      }
+    },
+    {
+      "id": "royalty-free-lofi-bgm-pack",
+      "status": "live",
+      "category": { "en": "Sound", "zh": "音樂" },
+      "price": 9.0,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/lofi-focus-bgm-pack",
+      "image": "product-bgm",
+      "title": {
+        "en": "Royalty-Free Lo-Fi & Focus BGM Pack",
+        "zh": "免版稅 Lo-Fi 專注音樂包"
+      },
+      "summary": {
+        "en": "Four instrumental loops for YouTube, Shorts, Reels and podcasts, with a written commercial licence. No vocals, no copyright claims.",
+        "zh": "四首器樂循環，適用 YouTube、Shorts、Reels 與 Podcast，附書面商業授權。無人聲、不怕版權聲明。"
+      },
+      "details": {
+        "en": [
+          "Warm rainy café lo-fi (80 BPM), midnight synthwave (90 BPM), sunny acoustic (95 BPM), deep-focus ambient",
+          "MP3 192 kbps · 44.1 kHz stereo · no vocals · clean starts and ends for looping",
+          "10.8 MB ZIP — instant download, licence (LICENSE.txt) inside"
+        ],
+        "zh": [
+          "雨天咖啡 lo-fi（80 BPM）、深夜 synthwave（90 BPM）、晴日木吉他（95 BPM）、深層專注氛圍",
+          "MP3 192 kbps · 44.1 kHz 立體聲 · 無人聲 · 開頭結尾乾淨，便於循環",
+          "10.8 MB ZIP — 即時下載，授權書（LICENSE.txt）隨檔案附上"
+        ]
+      }
+    },
+    {
+      "id": "seoul-local-gems-guide-en",
+      "status": "live",
+      "category": { "en": "Travel guide", "zh": "旅遊指南" },
+      "price": 7.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/seoul-hidden-gems-2027-guide",
+      "image": "product-guide-en",
+      "title": {
+        "en": "Seoul & Beyond 2027 — Local Gems & Café Guide",
+        "zh": "首爾與近郊 2027 — 在地景點與咖啡指南（英文版）"
+      },
+      "summary": {
+        "en": "An illustrated, opinionated guide to Seongsu, Yeonnam, Euljiro, Bukchon and Songdo — cafés, transit cards, etiquette and quiet places to stay.",
+        "zh": "以插畫寫成的在地指南：聖水、延南、乙支路、北村與松島——咖啡店、交通卡、用餐禮儀與安靜的住宿選擇。"
+      },
+      "details": {
+        "en": [
+          "8-page illustrated PDF — instant download after checkout",
+          "Five neighbourhoods: Seongsu, Yeonnam & Hongdae, Euljiro, Bukchon and Songdo",
+          "Cozy stays, café picks and a Songdo day trip",
+          "2027 fares — T-money and Climate Card explained simply — plus a 3-day itinerary"
+        ],
+        "zh": [
+          "8 頁插畫 PDF — 結帳後立即下載",
+          "五個街區：聖水、延南洞・弘大、乙支路、北村與松島",
+          "質感住宿、咖啡廳清單與松島一日遊",
+          "2027 票價 — T-money 與氣候卡簡單說明 — 以及 3 日行程"
+        ]
+      }
+    },
+    {
+      "id": "seoul-local-gems-guide-zh",
+      "status": "live",
+      "category": { "en": "Travel guide", "zh": "旅遊指南" },
+      "price": 7.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/seoul-hidden-gems-2027-zh",
+      "image": "product-guide-zh",
+      "title": {
+        "en": "Seoul Local Gems 2027 — Traditional Chinese Edition",
+        "zh": "首爾在地私房景點 2027 — 繁體中文版"
+      },
+      "summary": {
+        "en": "The same illustrated Seoul guide in Traditional Chinese, with the café list, market tips and airport-to-city routes.",
+        "zh": "同一個插畫版首爾指南的繁體中文版，收錄咖啡店清單、市場小訣竅與機場到市區的路線。"
+      },
+      "details": {
+        "en": [
+          "8 pages in Traditional Chinese — instant PDF download after checkout",
+          "Five neighbourhoods: Seongsu, Yeonnam & Hongdae, Euljiro, Bukchon and Songdo",
+          "Cozy stays, café picks and a Songdo day trip",
+          "2027 fares and a 3-day itinerary"
+        ],
+        "zh": [
+          "8 頁繁體中文 PDF — 結帳後立即下載",
+          "五個街區：聖水、延南洞・弘大、乙支路、北村與松島",
+          "質感住宿、咖啡廳清單與松島一日遊",
+          "2027 票價與 3 日行程"
+        ]
+      }
+    }
+  ]
+}

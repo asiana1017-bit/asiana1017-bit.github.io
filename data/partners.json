@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-14",
+  "disclosure": {
+    "en": "Some links on this site are affiliate links. If you book or buy through them, we may earn a small commission at no extra cost to you.",
+    "zh": "本網站部分連結為聯盟行銷連結。若你透過這些連結訂房或購物，我們可能獲得少許佣金，對你的價格沒有任何影響。"
+  },
+  "partners": [
+    {
+      "id": "stays",
+      "tag": { "en": "Korea stays", "zh": "韓國住宿" },
+      "title": { "en": "Agoda — hotels, guesthouses & hanok stays", "zh": "Agoda — 飯店、民宿與韓屋住宿" },
+      "body": {
+        "en": "Booking links for Seoul, Busan and Incheon, including the neighbourhoods in our guide. Tracking link is being finalised with our Agoda partner account.",
+        "zh": "首爾、釜山與仁川的訂房連結，包含指南中介紹的街區。追蹤連結正透過 Agoda 合作帳戶設定中。"
+      },
+      "cta": { "en": "Find a stay", "zh": "尋找住宿" },
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "beauty",
+      "tag": { "en": "K-beauty", "zh": "韓妝" },
+      "title": { "en": "Olive Young — K-beauty picks", "zh": "Olive Young — 韓妝選物" },
+      "body": {
+        "en": "The sheet masks, sunscreens and lip tints we actually repurchase, linked through the Olive Young curator programme once approved.",
+        "zh": "我們真的會回購的面膜、防曬與唇彩，待 Olive Young 購物策展人審核通過後提供連結。"
+      },
+      "cta": { "en": "Shop K-beauty", "zh": "逛韓妝" },
+      "url": null,
+      "status": "pending"
+    },
+    {
+      "id": "deals",
+      "tag": { "en": "Korea deals", "zh": "韓國好物" },
+      "title": { "en": "Coupang & AliExpress — everyday finds", "zh": "Coupang 與 AliExpress — 生活好物" },
+      "body": {
+        "en": "Travel adapters, luggage scales, heating pads and the small things worth buying before you fly. Affiliate links are being set up.",
+        "zh": "旅行轉接頭、行李秤、暖暖包，以及出發前值得先買的小東西。聯盟連結設定中。"
+      },
+      "cta": { "en": "See the finds", "zh": "看看好物" },
+      "url": null,
+      "status": "pending"
+    }
+  ]
+}

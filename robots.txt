@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (absolute URL — replace the domain if you deploy somewhere else)
+Sitemap: https://asiana1017-bit.github.io/sitemap.xml
