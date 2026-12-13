@@ -167,12 +167,19 @@ window.I18N = {
 
     "nav.kbeauty": "K-beauty",
 
-    "kb.eyebrow": "K-beauty, in order",
-    "kb.title": "The 5-step Korean skincare routine.",
+    "kb.eyebrow": "K-beauty · the glow you keep",
+    "kb.title": "Glass skin, in five quiet minutes.",
     "kb.lede":
-      "Five products, in the order Koreans actually use them — cleanser, toner, serum, cream, sunscreen. What each step is for, how much goes on your face, and what not to mix. Written for skin that is dry or easily annoyed.",
-    "kb.ctaSteps": "Jump to the five steps",
+      "Hydrated, light-catching, almost transparent — the finish Koreans call glass skin is five steps in the same order, morning and night. Nothing rare, nothing expensive: the bottles Korean drugstores keep selling out of. Start tonight, and your skin starts holding the light like this.",
+    "kb.ctaSteps": "See the five steps",
     "kb.ctaTool": "Korea trip budget tool",
+    "kb.heroStepsLabel": "The order of the five steps",
+    "kb.heroStep1": "Cleanse",
+    "kb.heroStep2": "Tone",
+    "kb.heroStep3": "Treat",
+    "kb.heroStep4": "Seal",
+    "kb.heroStep5": "Protect",
+    "kb.heroCredit": "Editorial visual created with AI for this guide — not a customer result.",
     "kb.stepsEyebrow": "The five steps",
     "kb.stepsTitle": "One product per step, nothing extra",
     "kb.stepsSub":
@@ -449,12 +456,19 @@ window.I18N = {
 
     "nav.kbeauty": "韓妝",
 
-    "kb.eyebrow": "按順序的韓妝",
-    "kb.title": "韓國護膚五步驟。",
+    "kb.eyebrow": "韓妝 · 會留住的那道光",
+    "kb.title": "玻璃光肌，每天五分鐘。",
     "kb.lede":
-      "五樣產品，照韓國人實際使用的順序排好——洗面乳、化妝水、精華、乳霜、防曬。每一步為什麼存在、臉上該用多少、哪些不要混著用。寫給乾燥、容易鬧脾氣的肌膚。",
-    "kb.ctaSteps": "直接看五個步驟",
+      "含水、透亮、像玻璃一樣會反光——韓國人所說的「玻璃光肌」，就是五個步驟、照同樣的順序，早晚各一次。不稀罕，也不貴：就是韓國藥妝店一再補貨的那幾瓶。今晚開始，你的皮膚也會這樣留住光。",
+    "kb.ctaSteps": "看這五個步驟",
     "kb.ctaTool": "韓國旅遊預算工具",
+    "kb.heroStepsLabel": "五個步驟的順序",
+    "kb.heroStep1": "清潔",
+    "kb.heroStep2": "化妝水",
+    "kb.heroStep3": "精華",
+    "kb.heroStep4": "乳霜",
+    "kb.heroStep5": "防曬",
+    "kb.heroCredit": "本頁的編輯風格影像是為這份指南以 AI 生成，並非使用者的實際效果。",
     "kb.stepsEyebrow": "五個步驟",
     "kb.stepsTitle": "一個步驟一樣，不多加",
     "kb.stepsSub":
