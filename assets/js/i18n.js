@@ -91,7 +91,7 @@ window.I18N = {
     "goods.eyebrow": "Digital goods",
     "goods.title": "Small, useful things we make",
     "goods.sub":
-      "Printable planners, 4K wallpapers and illustrated guides — instant downloads from our Gumroad store. No shipping, no subscription.",
+      "Printable planners, 4K wallpapers, illustrated guides, an AI prompt playbook and an Excel finance tracker — instant downloads from our Gumroad store. No shipping, no subscription.",
     "goods.cta": "See everything in the store",
     "goods.soon": "In the works",
     "goods.price": "Instant download",
@@ -108,7 +108,7 @@ window.I18N = {
     "about.eyebrow": "The studio",
     "about.title": "A small studio in Incheon.",
     "about.body1":
-      "Cozy Minimalist Studio makes quiet, useful digital goods in Incheon, Korea: printable planners, 4K wallpapers, sound packs and travel guides written from years of living here. Everything is made in-house and sold through Gumroad — no inventory, no shipping, nothing to wait for.",
+      "Cozy Minimalist Studio makes quiet, useful digital goods in Incheon, Korea: printable planners, 4K wallpapers, sound packs, travel guides written from years of living here, an AI prompt playbook for small shops and an Excel finance dashboard. Everything is made in-house and sold through Gumroad — no inventory, no shipping, nothing to wait for.",
     "about.body2":
       "This budget tool exists because visitors keep asking the same thing: how much does a week in Korea actually cost? Now the answer is a page you can adjust.",
 
@@ -125,7 +125,7 @@ window.I18N = {
     "store.eyebrow": "The store",
     "store.title": "Digital goods, made slowly.",
     "store.lede":
-      "Download once, keep forever. Everything below is a file, not a shipment — planners, wallpapers, guides and sound, sold through Gumroad.",
+      "Download once, keep forever. Everything below is a file, not a shipment — planners, wallpapers, guides, sound, AI prompt books and Excel trackers, sold through Gumroad.",
     "store.buy": "Buy on Gumroad",
     "store.all": "All goods",
     "store.comingTitle": "In the works",
@@ -169,7 +169,7 @@ window.I18N = {
       "Free Korea travel budget calculator in USD, TWD and KRW — stays, food, cafés, transit and shopping in one screen. Plus printable planners and Seoul guides.",
     "meta.storeTitle": "Digital Goods — Planners, Wallpapers & Seoul Guides",
     "meta.storeDesc":
-      "Instant digital downloads from Cozy Minimalist Studio: 2027 printable planner, Cozy Minimalist 4K wallpapers, Lo-Fi BGM and illustrated Seoul guides."
+      "Instant digital downloads from Cozy Minimalist Studio: 2027 printable planner, Cozy Minimalist 4K wallpapers, Lo-Fi BGM, illustrated Seoul guides, a 112-prompt AI playbook and a 2027 Excel finance dashboard."
   },
 
   zh: {
@@ -260,7 +260,7 @@ window.I18N = {
     "goods.eyebrow": "數位商品",
     "goods.title": "我們慢慢做的小東西",
     "goods.sub":
-      "可列印手帳、4K 桌布與插畫旅遊指南，透過 Gumroad 商店即時下載。免運費、無訂閱。",
+      "可列印手帳、4K 桌布、插畫旅遊指南、AI 提示詞攻略與 Excel 財務追蹤表，透過 Gumroad 商店即時下載。免運費、無訂閱。",
     "goods.cta": "前往商店看全部",
     "goods.soon": "製作中",
     "goods.price": "即時下載",
@@ -277,7 +277,7 @@ window.I18N = {
     "about.eyebrow": "工作室",
     "about.title": "位於仁川的小工作室。",
     "about.body1":
-      "Cozy Minimalist Studio 在韓國仁川製作安靜而實用的數位商品：可列印手帳、4K 桌布、音樂包，以及以在地生活經驗寫成的旅遊指南。所有商品都在工作室完成，並透過 Gumroad 販售——沒有庫存、沒有運費，也不需要等待。",
+      "Cozy Minimalist Studio 在韓國仁川製作安靜而實用的數位商品：可列印手帳、4K 桌布、音樂包、以在地生活經驗寫成的旅遊指南、給小店的 AI 提示詞攻略，以及 Excel 財務儀表板。所有商品都在工作室完成，並透過 Gumroad 販售——沒有庫存、沒有運費，也不需要等待。",
     "about.body2":
       "這個預算工具來自旅人反覆問的同一個問題：來韓國玩一週，到底要準備多少錢？現在，答案是一個可以自己調整的頁面。",
 
@@ -293,7 +293,7 @@ window.I18N = {
     "store.eyebrow": "商店",
     "store.title": "慢慢製作的數位商品。",
     "store.lede":
-      "下載一次，永久保存。以下都是檔案，不是寄送——手帳、桌布、指南與音樂，全部透過 Gumroad 販售。",
+      "下載一次，永久保存。以下都是檔案，不是寄送——手帳、桌布、指南、音樂、AI 提示詞書與 Excel 追蹤表，全部透過 Gumroad 販售。",
     "store.buy": "在 Gumroad 購買",
     "store.all": "全部商品",
     "store.comingTitle": "製作中",
@@ -335,6 +335,6 @@ window.I18N = {
       "免費韓國旅遊預算計算機，同時顯示美元、台幣與韓元——住宿、餐飲、咖啡、交通與購物一頁搞定。另有可列印手帳與首爾指南。",
     "meta.storeTitle": "數位商品 — 手帳、桌布與首爾指南",
     "meta.storeDesc":
-      "Cozy Minimalist Studio 的即時數位下載：2027 可列印手帳、Cozy Minimalist 4K 桌布、Lo-Fi 音樂包與插畫首爾指南。"
+      "Cozy Minimalist Studio 的即時數位下載：2027 可列印手帳、4K 桌布、Lo-Fi 音樂包、插畫首爾指南、112 個 AI 提示詞攻略與 2027 Excel 財務儀表板。"
   }
 };

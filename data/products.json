@@ -155,6 +155,68 @@
           "2027 票價與 3 日行程"
         ]
       }
+    },
+    {
+      "id": "ai-prompts-playbook-2027",
+      "status": "live",
+      "category": { "en": "AI & Work", "zh": "AI 與工作" },
+      "price": 9.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/ai-prompts-playbook-2027",
+      "image": "product-ai-prompts",
+      "title": {
+        "en": "112 AI Prompts for Small Business & Solo Creators — 2027 Playbook",
+        "zh": "112 個 AI 提示詞：小型商家與個人創作者 2027 攻略"
+      },
+      "summary": {
+        "en": "112 copy-and-paste AI prompts for product pages, social hooks, replies, emails and SEO — each with a line on when to use it. 27-page A4 PDF.",
+        "zh": "112 個可直接貼上的 AI 提示詞，涵蓋商品文案、社群開頭、客服回覆、信件與 SEO——每一則都附上使用時機。27 頁 A4 PDF。"
+      },
+      "details": {
+        "en": [
+          "27 pages · A4 PDF — print it, or keep it on a tablet in GoodNotes / Notability",
+          "7 sections: product copy 16 · social hooks & scripts 17 · customer service 15 · email 15 · SEO & blog 16 · daily ops & pricing 18 · visuals & thumbnails 15",
+          "Every prompt follows the same four lines: role, context, task, format",
+          "Works with ChatGPT, Claude, Gemini and Copilot · instant download, no subscription, no expiry"
+        ],
+        "zh": [
+          "27 頁 · A4 PDF——可列印，或用平板上的 GoodNotes／Notability 開啟",
+          "7 大類：商品文案 16 · 社群開頭與腳本 17 · 客服回覆 15 · 信件開發 15 · SEO 與部落格 16 · 日常營運與定價 18 · 視覺與縮圖 15",
+          "每則提示詞都是同一個四行結構：角色、背景、任務、格式",
+          "適用 ChatGPT、Claude、Gemini 與 Copilot · 即時下載，無訂閱、無到期日"
+        ]
+      }
+    },
+    {
+      "id": "2027-finance-subscription-dashboard",
+      "status": "live",
+      "category": { "en": "Finance", "zh": "理財" },
+      "price": 12.99,
+      "currency": "USD",
+      "url": "https://asiana7.gumroad.com/l/2027-finance-subscription-dashboard",
+      "image": "product-finance",
+      "title": {
+        "en": "2027 Finance & Subscription Dashboard — Excel Tracker",
+        "zh": "2027 財務與訂閱儀表板 — Excel 追蹤表"
+      },
+      "summary": {
+        "en": "One Excel workbook for 2027: income, spending, budgets and every subscription on a single dashboard, with formulas that follow what you type.",
+        "zh": "一個 Excel 活頁簿搞定 2027：收入、支出、預算與每一筆訂閱都在同一張儀表板，公式會跟著你輸入的數字更新。"
+      },
+      "details": {
+        "en": [
+          "6 sheets: Dashboard, Transactions, Subscriptions, 2027 Budget, Lists, Start Here",
+          "Every subscription's monthly and annual cost calculated from its billing cycle, with renewal dates",
+          "Budget vs. actual per category, % used and monthly cash flow — formula-driven, no macros, no add-ons",
+          "Microsoft Excel 2016+ (.xlsx), imports cleanly into Google Sheets · instant download"
+        ],
+        "zh": [
+          "6 張工作表：儀表板、交易明細、訂閱、2027 預算、清單、開始使用",
+          "每筆訂閱依扣款週期自動算出月費與年費，並列出續約日",
+          "各類別預算與實際支出、使用百分比、每月現金流——全由公式計算，無巨集、無外掛",
+          "Microsoft Excel 2016+（.xlsx），可匯入 Google Sheets · 即時下載"
+        ]
+      }
     }
   ]
 }
