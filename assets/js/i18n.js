@@ -167,7 +167,7 @@ window.I18N = {
     "meta.homeTitle": "Korea Travel Budget Estimator — Cozy Minimalist Studio",
     "meta.homeDesc":
       "Free Korea travel budget calculator in USD, TWD and KRW — stays, food, cafés, transit and shopping in one screen. Plus printable planners and Seoul guides.",
-    "meta.storeTitle": "Digital Goods — Planners, Wallpapers & Seoul Guides",
+    "meta.storeTitle": "Digital Goods — Planners, Wallpapers, Seoul Guides & AI Playbooks",
     "meta.storeDesc":
       "Instant digital downloads from Cozy Minimalist Studio: 2027 printable planner, Cozy Minimalist 4K wallpapers, Lo-Fi BGM, illustrated Seoul guides, a 112-prompt AI playbook and a 2027 Excel finance dashboard."
   },
@@ -333,7 +333,7 @@ window.I18N = {
     "meta.homeTitle": "韓國旅遊預算估算器 — Cozy Minimalist Studio",
     "meta.homeDesc":
       "免費韓國旅遊預算計算機，同時顯示美元、台幣與韓元——住宿、餐飲、咖啡、交通與購物一頁搞定。另有可列印手帳與首爾指南。",
-    "meta.storeTitle": "數位商品 — 手帳、桌布與首爾指南",
+    "meta.storeTitle": "數位商品 — 手帳、桌布、首爾指南與 AI 攻略",
     "meta.storeDesc":
       "Cozy Minimalist Studio 的即時數位下載：2027 可列印手帳、4K 桌布、Lo-Fi 音樂包、插畫首爾指南、112 個 AI 提示詞攻略與 2027 Excel 財務儀表板。"
   }
