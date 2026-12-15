@@ -75,7 +75,8 @@ img{max-width:100%;display:block}
   margin:6px 0 0;font-size:.86rem;font-weight:600;color:var(--muted);letter-spacing:0;
 }
 .hero .tagline{
-  margin:12px auto 0;max-width:23em;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  margin:12px auto 0;max-width:21em;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  word-break:keep-all;
 }
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 0;padding:0}
 .chips li{
@@ -109,14 +110,14 @@ img{max-width:100%;display:block}
   display:grid;place-items:center;font-size:1.85rem;line-height:1;
   background:linear-gradient(150deg,#fff2e6,#ffe6d2);border:1px solid #f6dcc4;
 }
-.fmeta{min-width:0}
+.fmeta{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
 .ftag{
   display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.02em;
   padding:2px 8px;border-radius:6px;color:#fff;
   background:linear-gradient(135deg,var(--broth),var(--amber));
 }
 .fname{
-  margin:5px 0 0;font-size:1rem;font-weight:800;letter-spacing:-.03em;line-height:1.32;word-break:keep-all;
+  display:block;margin:5px 0 0;font-size:1rem;font-weight:800;letter-spacing:-.03em;line-height:1.32;word-break:keep-all;
 }
 .fopt{display:block;margin:3px 0 0;font-size:.76rem;font-weight:600;color:var(--muted)}
 .pricebox{
@@ -138,11 +139,12 @@ img{max-width:100%;display:block}
   background:linear-gradient(135deg,var(--broth-deep),var(--broth));
 }
 .fwhy{
-  margin:12px 2px 0;font-size:.8rem;line-height:1.6;color:var(--ink-2);
+  display:block;margin:12px 2px 0;font-size:.8rem;line-height:1.6;color:var(--ink-2);
   font-weight:600;word-break:keep-all;
 }
 .adv{
-  margin:9px 2px 0;font-size:.7rem;line-height:1.6;color:#a2907f;word-break:keep-all;
+  display:block;margin:9px 2px 0;padding-top:9px;border-top:1px dashed #f0e0cf;
+  font-size:.7rem;line-height:1.6;color:#a2907f;word-break:keep-all;
 }
 
 /* ===== 링크 ===== */
@@ -260,8 +262,8 @@ img{max-width:100%;display:block}
     </span>
     <span class="fcta">쿠팡에서 보기 ›</span>
     <span class="fwhy">손으로 계속 누르는 분무기는 손가락이 아픈데, 이건 한 번 압축해두면 연속으로 나와서 가게 화초 물 줄 때 편합니다. 주방·창틀 청소에도 씁니다.</span>
-    <span class="adv">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
   </a>
+  <p class="adv">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 
   <p class="label">매장·주방·생활 꿀템</p>
 
